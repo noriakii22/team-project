@@ -1,0 +1,26 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+out/
+*.pdb
+*.ilk
+*.pch
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Build artifacts
+*.o
+*.out
+app
